@@ -1,6 +1,6 @@
 ### logistic-regression / `README.md`
 ```markdown
-# Logistic Regression (from scratch)
+## Logistic Regression (from scratch)
 Λογιστική παλινδρόμηση με gradient descent και προαιρετική οπτικοποίηση ορίου απόφασης.
 
 ## Απαιτήσεις
